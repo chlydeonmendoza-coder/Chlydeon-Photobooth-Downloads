@@ -12,8 +12,8 @@ Download the latest Windows installer from the [Releases](../../releases) page.
 - Windows 10
 - Windows 11
 
-Give a direct message to 
+Give a direct message for the license code.
  - Facebook : Chlydeon 
  - Instagram : Chlydeon
- - Email : Chlydeon
-**For the license code.**
+ - Email : chlydeonmendoza@gmail.com
+
