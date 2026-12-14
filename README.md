@@ -14,6 +14,6 @@ Download the latest Windows installer from the [Releases](../../releases) page.
 
 Give a direct message for the license code.
  - Facebook : Chlydeon 
- - Instagram : Chlydeon
+ - Instagram : @Chlydeon
  - Email : chlydeonmendoza@gmail.com
 
